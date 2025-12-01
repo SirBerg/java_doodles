@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Spinmyheadrightroundrightround</string>
+    <string-array name="treeNames">
+        <item>Bergahorn</item>
+        <item>Douglasie</item>
+        <item>Esche</item>
+        <item>Fichte</item>
+        <item>Lärche</item>
+        <item>Rotbuche</item>
+        <item>Schwarzkiefer</item>
+        <item>Tanne</item>
+        <item>Traubeneiche (Lehm)</item>
+        <item>Traubeneiche (Muschelkalk)</item>
+        <item>Weißkiefer</item>
+    </string-array>
+    <string name="info_message">Hello Mom &amp; Dad!</string>
+</resources>
